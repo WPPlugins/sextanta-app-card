@@ -1,0 +1,36 @@
+/* Sextanta App Card. Colours follow the theme: light, dark, or auto (system). Neutral on purpose: the card belongs to the app and to your site. */
+.sxac{--sxac-bg:#fff;--sxac-fg:#17171a;--sxac-mute:#66666d;--sxac-line:rgba(0,0,0,.09);--sxac-off:rgba(0,0,0,.14);--sxac-star:#e8930c;--sxac-btn:#17171a;--sxac-on:#fff;--sxac-soft:#f5f5f7;--sxac-shadow:0 1px 2px rgba(0,0,0,.04),0 12px 32px -12px rgba(0,0,0,.14);
+  max-width:440px;box-sizing:border-box;background:var(--sxac-bg);color:var(--sxac-fg);border:1px solid var(--sxac-line);border-radius:24px;padding:20px;box-shadow:var(--sxac-shadow);
+  font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;text-align:left;-webkit-font-smoothing:antialiased}
+.sxac-dark{--sxac-bg:#17171b;--sxac-fg:#f5f5f7;--sxac-mute:#a5a5ad;--sxac-line:rgba(255,255,255,.1);--sxac-off:rgba(255,255,255,.2);--sxac-star:#f2b544;--sxac-btn:#f5f5f7;--sxac-on:#17171b;--sxac-soft:#222227;--sxac-shadow:none}
+@media (prefers-color-scheme:dark){.sxac-auto{--sxac-bg:#17171b;--sxac-fg:#f5f5f7;--sxac-mute:#a5a5ad;--sxac-line:rgba(255,255,255,.1);--sxac-off:rgba(255,255,255,.2);--sxac-star:#f2b544;--sxac-btn:#f5f5f7;--sxac-on:#17171b;--sxac-soft:#222227;--sxac-shadow:none}}
+.sxac p{margin:0;overflow-wrap:anywhere}
+.sxac-head{display:flex;gap:16px;align-items:center}
+.sxac-head>div{min-width:0}
+.sxac .sxac-icon{width:72px;height:72px;border-radius:22.5%;flex:none;box-shadow:0 0 0 1px var(--sxac-line)}
+.sxac-name{font-weight:650;font-size:18px;line-height:1.25;letter-spacing:-.01em;text-wrap:balance}
+.sxac .sxac-dev{color:var(--sxac-mute);font-size:14px;margin-top:4px}
+.sxac-rate{display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:center;margin-top:20px;font-size:13px;line-height:1.4;color:var(--sxac-mute)}
+.sxac-rate b{grid-row:span 2;font-size:40px;font-weight:650;line-height:1;letter-spacing:-.03em;color:var(--sxac-fg);font-variant-numeric:tabular-nums}
+.sxac-rate .sxac-stars{justify-self:start;font-size:17px;align-self:end}
+.sxac-rate span:only-child{grid-column:1/-1}
+.sxac-stars{position:relative;display:inline-block;letter-spacing:1.5px;color:var(--sxac-off);font-size:14px;line-height:1.15}
+.sxac-stars i{position:absolute;inset:0 auto 0 0;overflow:hidden;color:var(--sxac-star);font-style:normal;white-space:nowrap}
+.sxac-sec{margin-top:24px}
+.sxac .sxac-sec h3{font-family:inherit;font-size:15px;font-weight:650;line-height:1.4;letter-spacing:0;margin:0 0 4px;padding:0;color:inherit}
+.sxac-meta{color:var(--sxac-mute);font-size:13px}
+.sxac-meta+.sxac-notes{margin-top:8px}
+.sxac-notes{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:6;overflow:hidden}
+.sxac-rev{background:var(--sxac-soft);border-radius:16px;padding:14px 16px;margin-top:8px}
+.sxac-t{font-weight:600}
+.sxac .sxac-t{margin-top:4px}
+.sxac .sxac-a{color:var(--sxac-mute);font-size:13px;margin-top:6px}
+.sxac .sxac-open{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:20px;min-height:48px;box-sizing:border-box;background:var(--sxac-btn);color:var(--sxac-on);text-decoration:none;font-weight:600;line-height:1.3;padding:10px 20px;border-radius:14px;transition:opacity .15s}
+.sxac .sxac-open:hover{opacity:.86;color:var(--sxac-on)}
+.sxac a:focus-visible{outline:2px solid var(--sxac-fg);outline-offset:3px;border-radius:14px}
+.sxac .sxac-by{display:block;margin-top:14px;font-size:12px;text-align:center;color:var(--sxac-mute);text-decoration:none}
+.sxac .sxac-by:hover{text-decoration:underline}
+.sxac-err{color:var(--sxac-mute)}
+.sxac .screen-reader-text,.sxac-note .screen-reader-text{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.sxac .sxac-si{flex:none;width:17px;height:17px}
+@media (prefers-reduced-motion:reduce){.sxac .sxac-open{transition:none}}

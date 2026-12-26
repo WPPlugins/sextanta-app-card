@@ -1,0 +1,53 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "sextanta/app-card",
+  "title": "Sextanta App Card",
+  "category": "widgets",
+  "icon": "smartphone",
+  "description": "Your iOS app's App Store rating, latest version, release notes and recent reviews.",
+  "keywords": [
+    "app store",
+    "ios",
+    "rating",
+    "reviews",
+    "app"
+  ],
+  "textdomain": "sextanta-app-card",
+  "attributes": {
+    "store": {
+      "type": "string"
+    },
+    "play": {
+      "type": "string"
+    },
+    "appId": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "show": {
+      "type": "array"
+    },
+    "reviews": {
+      "type": "number"
+    },
+    "minRating": {
+      "type": "number"
+    },
+    "theme": {
+      "type": "string"
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "left",
+      "center",
+      "right"
+    ]
+  },
+  "editorScript": "file:./index.js",
+  "style": "sextanta-app-card"
+}
